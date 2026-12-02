@@ -1,5 +1,5 @@
 # BlinkIT Grocery Sales Analysis | Power BI
-
+![Dashboard](https://github.com/sxalisa003-alt/BlinkIt-Sales-Analysis/blob/d6a9609e48ab0516747d568e5199ce1e2b21a135/media/Screenshot%202026-12-02%20145938.png)
 ## Project Overview
 
 This project analyses BlinkIT grocery sales data to evaluate product performance, outlet sales and customer ratings.
