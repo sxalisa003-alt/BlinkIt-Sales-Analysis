@@ -72,6 +72,13 @@ The fat-content categories included inconsistent labels such as `LF`, `low fat`,
 
 The `Item Weight` column contained 1,463 missing values. These were identified during data-quality checks.
 
+## Dashboard View
+
+
+https://github.com/user-attachments/assets/04e8ff1f-d1de-4f9b-9d36-17b502c2ce02
+
+
+
 ## Key Performance Indicators
 
 The dashboard tracks four primary performance indicators:
